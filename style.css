@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:sans-serif ;
+}
+h1{
+    color: maroon;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 900;
+    padding: 40px;
+    border-bottom: 1px solid lightslategray;
+}
+#about{
+    padding: 10px;
+    font-weight: 700px;
+}
+#about h2, p{
+    padding: 20px 10px;
+}
+h3{
+    text-align: center;
+    color: lightslategray;
+    background-color: white;
+}
+body{
+    background: url(https://static.toiimg.com/photo/msid-88411874,width-96,height-65.cms);
+    background-size: cover;
+
+}
+#banner{
+    width: 100%;
+}
+.outerbox{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    overflow-x: scroll;
+}
+.innerbox{
+    flex-shrink: 0;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+}
+.outerbox img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 1s;
+}
+.innerbox img:hover{
+    transform: rotateX(10deg) rotateY(10deg) rotateZ(2deg) ;
+}
